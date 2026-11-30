@@ -27,7 +27,7 @@
 
   environment.systemPackages = with pkgs; [
     gnome-console
-    blueberry
+    blueman
     file-roller
     gnome-disk-utility
     xed-editor
