@@ -7,11 +7,19 @@ let inherit (import ../variables.nix) var_username; in
     [
       ../services/base.nix
       ../services/btrfs.nix
-      ../services/bios.nix
       ../services/quickemu.nix
       ../services/vpn.nix
       ../users/${var_username}.nix
     ];
+
+##########
+## BOOT ##
+##########
+  boot.loader.grub = {
+    enable = true;
+    device = "/dev/disk/by-id/wwn-0x50026b77828998fb";
+    useOSProber = true;
+  };
 
 ##################
 ### NETWORKING ###
