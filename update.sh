@@ -5,6 +5,9 @@
 # Possibly add an if else condition so that it uses mv on first run if rsync is not available
 # This is an alternative to git clone that avoids some of the pitfalls of that tool such as overwriting non-empty directories
 
+# BACKUP CURRENT CONFIG
+tar --exclude='backup.tar.gz' -czvf backup.tar.gz .
+
 # PULL CONFIGS
 wget https://github.com/colino17/nixdots/archive/refs/heads/main.zip
 sleep 1
